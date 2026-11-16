@@ -5,7 +5,7 @@ public class Hari5TebakAngka {
         Scanner inp = new Scanner(System.in);
 
         int rahasia = (int) (Math.random() * 100) + 1;
-        ;
+
         int tebakan = -1;
         int jumlahTebakan = 0;
         System.out.println("rahasia " + rahasia);
