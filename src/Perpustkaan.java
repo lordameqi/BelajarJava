@@ -55,5 +55,9 @@ public class Perpustkaan {
         }
     }
 
+    int jumlahBuku(){
+        return daftar.size();
+    }
+
 
 }

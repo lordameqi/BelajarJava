@@ -23,6 +23,6 @@ public class Hari9Main {
         p.tampilkanSemua();
 
         System.out.println("--");
-        p.cariSemua("manusia");
+        p.cariSemua("bum");
     }
 }
